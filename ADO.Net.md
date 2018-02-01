@@ -1,0 +1,1 @@
+## ADO.Net Framework --> es un **ORM** (Mapeo Objeto-Relación) que se utiliza en ASP.
